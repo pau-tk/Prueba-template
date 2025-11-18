@@ -1,5 +1,5 @@
 <template>
-  <header class="bg-white border-b border-slate-200/00 flex items-center justify-between px-6 py-2 h-14">
+  <header class="fixed top-0 left-[248px] right-0 z-40 bg-white border-b border-slate-200/00 flex items-center justify-between px-6 py-2 h-14">
     <!-- Left Side -->
     <div class="flex items-center gap-4 flex-1 min-w-0">
       <!-- Plus Button -->
